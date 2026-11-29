@@ -49,7 +49,7 @@ h3 { color: var(--navy); font-size: 1.55rem; line-height: 1.2; }
 .hero-copy .eyebrow { margin-bottom: 24px; }
 .hero h1 { color: var(--navy); }
 .hero h1 em { color: var(--bordeaux); font-style: normal; }
-.hero-lead { max-width: 570px; margin-bottom: 28px; color: var(--muted); font-size: 1.05rem; line-height: 1.8; }
+.hero-lead { width: 100%; max-width: none; margin-bottom: 28px; color: var(--muted); font-size: 1.05rem; line-height: 1.8; }
 .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 27px; }
 .button { display: inline-flex; min-height: 50px; align-items: center; justify-content: center; gap: 22px; padding: 0 22px; border: 1px solid transparent; font-size: .83rem; font-weight: 700; transition: background-color 160ms ease, color 160ms ease, transform 160ms ease; }
 .phone-icon { width: 18px; height: 18px; flex: 0 0 auto; }
