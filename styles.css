@@ -119,8 +119,8 @@ h3 { color: var(--navy); font-size: 1.55rem; line-height: 1.2; }
 .contact-label { margin-bottom: 24px; color: var(--gold-light); font-size: .68rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
 .contact-phone { margin-bottom: 6px; color: var(--white); font-family: var(--serif); font-size: clamp(2.1rem, 4vw, 3.4rem); line-height: 1.2; }
 .contact-email { color: #c4ccce; font-size: .94rem; }
-.button-light { margin-top: auto; border-color: #2563eb; background: #2563eb; color: var(--white); }
-.button-light:hover { border-color: #1d4ed8; background: #1d4ed8; color: var(--white); }
+.button-light { margin-top: auto; border-color: var(--navy); background: var(--navy); color: var(--white); }
+.button-light:hover { border-color: #172531; background: #172531; color: var(--white); }
 .contact-details { display: grid; grid-column: 1 / -1; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 25px 30px; }
 .detail-block { display: flex; align-items: flex-start; gap: 13px; }
 .detail-visit { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: start; gap: 13px; }
@@ -159,7 +159,7 @@ h3 { color: var(--navy); font-size: 1.55rem; line-height: 1.2; }
 
 @media (min-width: 901px) {
   .hero-copy { max-width: none; }
-  .hero h1 { font-size: clamp(5.5rem, calc(11vw - 3px), 8.4375rem); }
+  .hero h1 { font-size: clamp(5rem, calc(10vw - 3px), 7.5rem); }
 }
 
 @media (max-width: 900px) {
