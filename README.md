@@ -16,4 +16,5 @@ The site has no build step or runtime dependencies.
 
 - The privacy page carries over the previous site's February 2020 text and explicitly describes features such as a contact form, cookies, and Google Analytics. Review and update it against the actual hosting and site functionality before publication.
 - The imprint is based on the information on the previous site. Confirm the legal wording and firm details before publication.
-- The original firm logo is used unchanged. The portrait images are local copies of images published on the previous firm website.
+- The original firm logo is used unchanged. The portrait images and Justitia photo are local copies of images published on the previous firm website.
+- The supplied map image requires verification of usage rights and any required attribution before publication.
