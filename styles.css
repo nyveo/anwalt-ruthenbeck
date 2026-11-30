@@ -121,7 +121,7 @@ h3 { color: var(--navy); font-size: 1.55rem; line-height: 1.2; }
 .contact-primary { display: flex; flex-direction: column; align-items: flex-start; padding: 24px 28px; border: 1px solid rgb(215 199 168 / 45%); background: rgb(255 255 255 / 3%); }
 .contact-label { margin-bottom: 24px; color: var(--beige-light); font-size: .68rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
 .contact-phone { margin-bottom: 6px; color: var(--white); font-family: var(--serif); font-size: clamp(2.1rem, 4vw, 3.4rem); line-height: 1.2; }
-.contact-email { color: #c4ccce; font-size: .94rem; }
+.contact-email { margin-top: 7px; color: var(--white); font-size: 1.125rem; }
 .button-light { margin-top: auto; border-color: var(--navy); background: var(--navy); color: var(--white); }
 .button-light:hover { border-color: #172531; background: #172531; color: var(--white); }
 .contact-details { display: grid; grid-column: 1 / -1; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 25px 30px; }
@@ -138,8 +138,6 @@ h3 { color: var(--navy); font-size: 1.55rem; line-height: 1.2; }
 .footer-main { display: flex; min-height: 160px; align-items: center; justify-content: space-between; gap: 30px; }
 .footer-brand { color: var(--white); }
 .footer-contact { display: flex; flex-direction: column; align-items: flex-end; gap: 5px; font-size: .85rem; }
-.footer-contact .footer-email { margin-top: 7px; color: var(--white); font-size: 1rem; }
-.footer-contact .footer-email:hover { color: var(--beige-light); }
 .footer-bottom { display: flex; min-height: 62px; align-items: center; justify-content: space-between; gap: 20px; border-top: 1px solid rgb(255 255 255 / 12%); color: #96a2a7; font-size: .7rem; }
 .footer-bottom nav { display: flex; gap: 24px; }
 .footer-bottom a:hover { color: var(--white); }
