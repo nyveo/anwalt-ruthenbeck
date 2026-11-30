@@ -91,6 +91,8 @@ h3 { color: var(--navy); font-size: 1.55rem; line-height: 1.2; }
 .notariat-copy .text-link { margin-top: 14px; }
 .notariat-copy .text-link { color: var(--navy); }
 .team-section { background: var(--paper); }
+.team-section .section-heading { display: block; }
+.team-section .section-heading > p { max-width: 650px; margin: 16px 0 0; }
 .team-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; align-items: stretch; }
 .team-card { display: flex; flex-direction: column; overflow: hidden; background: var(--white); border: 1px solid var(--line); }
 .team-card > img { width: 100%; height: 270px; object-fit: cover; object-position: center 30%; filter: grayscale(1); background: #e9e6df; }
