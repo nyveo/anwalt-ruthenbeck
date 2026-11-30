@@ -42,7 +42,7 @@ h3 { color: var(--navy); font-size: 1.55rem; line-height: 1.2; }
 .main-nav { display: flex; align-items: center; gap: clamp(18px, 3vw, 38px); }
 .main-nav a { color: #e4e6e5; font-size: .84rem; font-weight: 600; transition: color 160ms ease; }
 .main-nav a:hover { color: var(--beige-light); }
-.main-nav .nav-contact { display: inline-flex; min-height: 42px; align-items: center; gap: 18px; padding: 0 16px; border: 1px solid rgb(11 160 229 / 65%); color: var(--beige-light); }
+.main-nav .nav-contact { display: inline-flex; min-height: 42px; align-items: center; gap: 18px; padding: 0 16px; border: 1px solid rgb(11 160 229 / 65%); color: var(--white); }
 .menu-toggle { display: none; }
 .hero { position: relative; overflow: hidden; background: var(--paper); color: var(--ink); }
 .hero-grid { padding-block: 58px 42px; }
